@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact | SimpleTech</title>
+    <meta
+      name="description"
+      content="Contact SimpleTech using the demo form or the details on this page."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap nav">
+        <a class="logo" href="index.html">Simple<span>Tech</span></a>
+        <nav aria-label="Main">
+          <ul>
+            <li><a class="link" href="index.html">Home</a></li>
+            <li><a class="link" href="about.html">About</a></li>
+            <li><a class="link" href="services.html">Services</a></li>
+            <li>
+              <a class="link" href="contact.html" aria-current="page"
+                >Contact</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <div class="page-title">
+        <div class="wrap">
+          <h1>Contact</h1>
+          <p>Send us a message or find our details.</p>
+        </div>
+      </div>
+      <section>
+        <div class="wrap split">
+          <div>
+            <h2>Send a message</h2>
+            <form id="contactForm" action="#" method="post" novalidate>
+              <div>
+                <label for="n">Name</label><input id="n" name="name" required />
+              </div>
+              <div>
+                <label for="e">Email</label
+                ><input id="e" type="email" name="email" required />
+              </div>
+              <div>
+                <label for="s">Service</label
+                ><select id="s" name="service">
+                  <option>Website design</option>
+                  <option>HTML and CSS development</option>
+                  <option>Responsive layouts</option>
+                  <option>Git version control</option>
+                  <option>AWS S3 deployment</option>
+                  <option>Testing and validation</option>
+                </select>
+              </div>
+              <div>
+                <label for="m">Message</label
+                ><textarea id="m" name="message" required></textarea>
+              </div>
+              <button class="btn" type="submit">Send message</button>
+              <p id="ok" hidden class="note" role="status"></p>
+            </form>
+          </div>
+          <div>
+            <h2>Contact details</h2>
+            <div class="card">
+              <h3>Company</h3>
+              <p>SimpleTech<br />L&amp;T EduTech</p>
+            </div>
+            <br />
+            <div class="card">
+              <h3>Email</h3>
+              <p>simpletech123@gmail.com</p>
+            </div>
+            <br />
+            <div class="card">
+              <h3>Note</h3>
+              <p>Please enter the correct details.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <p>&copy; 2026 SimpleTech</p>
+        <p>L&amp;T EduTech, Project Statement 18</p>
+      </div>
+    </footer>
+    <script src="main.js"></script>
+  </body>
+</html>
