@@ -1,24 +1,97 @@
-# Multi_Page_Website_Deployment
-SimpleTech: four-page static website (L&T EduTech, Project Statement 18) (Home, About, Services, Contact) built with HTML and CSS, versioned with Git, hosted on AWS S3.
 
-## Structure
-index.html, about.html, services.html, contact.html, css/style.css, js/main.js (contact form logs submissions to the browser console), images/
+# SimpleTech – Multi-Page Website
 
-## Git
-git init
-git add .
-git commit -m "Initial commit: multi-page website"
-git branch -M main
-git remote add origin https://github.com/<your-username>/Multi_Page_Website_Deployment.git
-git push -u origin main
+## 📌 About the Project
 
-## AWS S3 static hosting
-1. S3 > Create bucket (unique name, e.g. simpletech-yourname). Turn OFF "Block all public access" and acknowledge.
-2. Upload all files and folders, keeping the structure.
-3. Bucket > Properties > Static website hosting > Enable. Index document: index.html. Error document: index.html.
-4. Bucket > Permissions > Bucket policy, paste (replace BUCKET_NAME):
-{"Version":"2012-10-17","Statement":[{"Sid":"PublicRead","Effect":"Allow","Principal":"*","Action":"s3:GetObject","Resource":"arn:aws:s3:::BUCKET_NAME/*"}]}
-5. Open the Bucket website endpoint shown under Static website hosting.
+SimpleTech started as a simple idea: to demonstrate how a small website can be planned, designed, developed, version-controlled, and deployed properly.
 
-## AWS CLI alternative
-aws s3 sync . s3://BUCKET_NAME --exclude ".git/*" --exclude "README.md"
+This project was developed as part of **L&T EduTech – Project Statement 18**. It is a four-page website designed to demonstrate basic web development concepts, clean navigation, structured content, and a consistent user interface.
+
+Each page focuses on a separate topic, making the website easy to navigate, understand, and maintain.
+
+## 🌐 Live Website
+
+**Deployed Website:** [Click Here to Visit SimpleTech](ADD_YOUR_DEPLOYED_WEBSITE_URL_HERE)
+
+## ✨ Features
+
+- Four interconnected web pages.
+- Simple and user-friendly navigation.
+- Clean and consistent website layout.
+- Organized content structure.
+- Responsive design (if implemented).
+- Easy-to-maintain HTML, CSS, and JavaScript files.
+- Version control and project management using Git and GitHub.
+
+## 📂 Project Structure
+
+```text
+Multi_pages_website/
+│
+├── index.html
+├── about.html
+├── contact.html
+├── services.html
+├── style.css
+├── main.js
+└── README.md
+```
+
+*Note: Update the file structure above if your actual project contains different filenames or folders.*
+
+## 🛠️ Technologies Used
+
+- HTML5 – Website structure
+- CSS3 – Styling and layout
+- JavaScript – Interactive functionality
+- Git – Version control
+- GitHub – Source code hosting
+- [Deployment Platform] – Website deployment
+
+## 🚀 Getting Started
+
+Follow these steps to run the project locally:
+
+1. Clone the repository:
+
+   ```bash
+   git clone YOUR_GITHUB_REPOSITORY_URL
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd Multi_pages_website
+   ```
+
+3. Open `index.html` in your browser.
+
+   Alternatively, use the Live Server extension in Visual Studio Code.
+
+## 📖 Project Objectives
+
+- Understand the fundamentals of multi-page website development.
+- Create structured and interconnected web pages.
+- Apply CSS for consistent styling.
+- Implement basic JavaScript functionality.
+- Understand Git and GitHub workflows.
+- Learn how to deploy and host a website.
+
+## 🎯 Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- Developing a multi-page website.
+- Organizing frontend project files.
+- Designing consistent navigation between pages.
+- Managing source code using Git and GitHub.
+- Understanding the website deployment process.
+
+
+## 📜 Acknowledgement
+
+This project was developed as part of the **L&T EduTech Project Statement 18**, with the objective of gaining practical experience in website development, version control, and deployment.
+
+---
+
+⭐ If you find this project useful, feel free to explore the repository!
